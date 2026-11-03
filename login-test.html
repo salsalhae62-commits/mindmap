@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>로그인 시험</title>
+    <link rel="manifest" href="/mindmap/login-test.webmanifest" />
+    <link rel="icon" type="image/png" href="/mindmap/icon-192.png" />
+    <link rel="apple-touch-icon" href="/mindmap/apple-touch-icon.png" />
+    <meta name="theme-color" content="#2563eb" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="로그인 시험" />
+    <script src="https://accounts.google.com/gsi/client" async></script>
+    <script type="module" crossorigin src="/mindmap/assets/loginTest-CYMqTMsW.js"></script>
+    <link rel="modulepreload" crossorigin href="/mindmap/assets/modulepreload-polyfill-P2Xu9kJm.js">
+    <link rel="stylesheet" crossorigin href="/mindmap/assets/loginTest-CYfsERnQ.css">
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>구글 로그인 시험</h1>
+      <p class="lead">
+        홈 화면에 설치한 앱에서 구글 로그인과 Drive 앱 전용 폴더 쓰기가 되는지 확인합니다.
+        <b>방법 A</b>(팝업)가 이 앱이 쓰려는 방식이고, <b>방법 B</b>(페이지 이동)는 A가 안 될 때의 대안입니다.
+      </p>
+
+      <section class="card" id="env"></section>
+
+      <section class="card" id="client-id-box" hidden>
+        <label for="client-id">OAuth 클라이언트 ID</label>
+        <input id="client-id" type="text" placeholder="xxxx.apps.googleusercontent.com" autocomplete="off" spellcheck="false" />
+        <button id="save-client-id" type="button">저장</button>
+      </section>
+
+      <section class="card buttons">
+        <button id="btn-popup" type="button" class="primary">방법 A — 팝업으로 로그인</button>
+        <button id="btn-redirect" type="button">방법 B — 페이지 이동으로 로그인</button>
+        <button id="btn-drive" type="button" disabled>받은 토큰으로 Drive 다시 시험</button>
+      </section>
+
+      <section class="card">
+        <div class="log-head">
+          <h2>기록</h2>
+          <button id="btn-copy" type="button" class="small">기록 복사</button>
+          <button id="btn-clear" type="button" class="small">지우기</button>
+        </div>
+        <ol id="log"></ol>
+      </section>
+    </main>
+  </body>
+</html>
