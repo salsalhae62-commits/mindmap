@@ -2,7 +2,7 @@
   "name": "마인드맵 로그인 시험",
   "short_name": "로그인 시험",
   "start_url": "./login-test.html",
-  "scope": "./",
+  "scope": "./login-test",
   "display": "standalone",
   "background_color": "#f7f7f5",
   "theme_color": "#2563eb",
